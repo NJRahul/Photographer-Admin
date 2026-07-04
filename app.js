@@ -1,5 +1,5 @@
 // ─── Config ───────────────────────────────────────────────────────────────────
-const API = 'http://localhost:3000/api';
+const API = 'https://photographer-backend-hfvm.onrender.com/api';
 
 const NAV = [
   { id: 'dashboard',     label: 'Dashboard',          icon: 'dashboard' },
